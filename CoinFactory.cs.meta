@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 6c8924d5e1343ef4f8e62ebc9e527f37
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - goldPrefab: {fileID: 4541131017655657469, guid: f5952fc7550ecaa468ed0994fc30bffb, type: 3}
+  - silverPrefab: {fileID: 637921421848116575, guid: b58ae6f8ca17d9a42800cfff5837da21, type: 3}
+  - copperPrefab: {fileID: 8578611504403456798, guid: 298c72e0498a2b54f87d46bd244eb38b, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
